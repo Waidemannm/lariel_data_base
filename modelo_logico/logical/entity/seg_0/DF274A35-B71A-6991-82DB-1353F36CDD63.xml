@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DF274A35-B71A-6991-82DB-1353F36CDD63" name="T_LS_RECADOS_ACEITOS">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 17:59:23 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_RECADO_ACEITO" id="DE4DB1B4-0A52-1460-BA43-5D32B3C34345">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 17:59:24 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MENSAGEM" id="4E360CC5-954C-23A6-A21E-8C660F8DC6CF">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 17:59:24 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1000</dataTypeSize>
+<ownDataTypeParameters>1000,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NM_CONVIDADOS" id="2A8200FD-6241-6F4F-4F5D-ED353468D0FE">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 17:59:24 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT_MENSAGEM" id="F2B4C9D9-351B-0587-D1A8-772D2197B993">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 18:00:36 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="BC6A31B4-7F7E-EE5D-939A-EC67A7953436" name="T_LS_RECADOS_PENDENTES PK">
+<createdBy>waidemannn_m</createdBy>
+<createdTime>2026-02-13 17:59:24 UTC</createdTime>
+<ownerDesignName>modelo_logico</ownerDesignName>
+<engineerTo>
+<item key="300130B9-F036-9F4A-C710-53F1172D1ADB" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DE4DB1B4-0A52-1460-BA43-5D32B3C34345</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,45 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="BB13143D-419C-212A-2267-F42E82816BCC">
+<createdBy>waidemannn_m</createdBy>
+<modifiedBy>waidemannn_m</modifiedBy>
+<createdTime>2026-01-22 22:25:46 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>2</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="78669F1A-2E94-AFA6-3E84-E4F0E94A52AC" otype="Entity" vid="8F6EBA98-5FF6-B819-14C2-A7D26ACACC06">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="122" y="48" width="297" height="158"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="83258C68-D4E8-2236-96BB-EC63B6E07061" otype="Entity" vid="3B0FD0AC-1105-97F1-AB50-73F5C95C88DE">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="113" y="276" width="265" height="133"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="CBF669E7-A57C-EB56-13F4-FE2B266C6D73" otype="Entity" vid="124813F1-4FEC-7130-A761-574695AEC08C">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="526" y="70" width="320" height="147"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="DF274A35-B71A-6991-82DB-1353F36CDD63" otype="Entity" vid="36A0DADF-B4FA-E86D-21B1-6366430DC3BA">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="522" y="274" width="320" height="147"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="97DB6051-1F1B-6C9C-B28C-C3ABC2E05DEF" otype="Relation" vid_source="8F6EBA98-5FF6-B819-14C2-A7D26ACACC06" vid_target="3B0FD0AC-1105-97F1-AB50-73F5C95C88DE">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="250" y="206"/>
+<point x="250" y="276"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>
