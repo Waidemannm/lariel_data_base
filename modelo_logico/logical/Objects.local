@@ -1,6 +1,8 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="DF274A35-B71A-6991-82DB-1353F36CDD63" name="" seqName="seg_0" propertyClassName="" propertyParentId="" propertySourceId="" propertyTargetId=""/>
    <object objectType="Entity" objectID="78669F1A-2E94-AFA6-3E84-E4F0E94A52AC" name="T_LS_NM_CONVITE" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="B1ED224E-3F78-1505-F0FB-22583D119C0F" propertySourceId="" propertyTargetId=""/>
    <object objectType="Entity" objectID="83258C68-D4E8-2236-96BB-EC63B6E07061" name="T_LS_CONVIDADOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="B1ED224E-3F78-1505-F0FB-22583D119C0F" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="CBF669E7-A57C-EB56-13F4-FE2B266C6D73" name="" seqName="seg_0" propertyClassName="" propertyParentId="" propertySourceId="" propertyTargetId=""/>
    <object objectType="Relation" objectID="97DB6051-1F1B-6C9C-B28C-C3ABC2E05DEF" name="Relation_1" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="B1ED224E-3F78-1505-F0FB-22583D119C0F" propertySourceId="78669F1A-2E94-AFA6-3E84-E4F0E94A52AC" propertyTargetId="83258C68-D4E8-2236-96BB-EC63B6E07061"/>
 </oracle.dbtools.crest.model.design.logical.LogicalDesign>
